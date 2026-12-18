@@ -1,108 +1,75 @@
-<div align="center">
+# Sai Amulya Pingili
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=6C63FF&center=true&vCenter=true&width=650&lines=30+XGBoost+models+for+California+air+quality;Text-to-SQL+agents+%7C+RAG+%7C+Ethical+AI+pipelines;186K+parcels+narrowed+to+20+data+center+sites;M.S.+Data+Science%2C+Analytics+%26+Engineering+%C2%B7+Arizona+State+University" alt="Typing SVG" />
+AI engineer with 1 year 7 months of experience across LLM systems, cloud architecture, data engineering, and analytics. Currently an AI Solutions and Cloud Intern at Artizent and an M.S. Data Science, Analytics & Engineering graduate from Arizona State University, May 2026.
 
-## Sai Amulya Pingili
+Based in Old Bridge, New Jersey. Open to AI Engineer, Forward Deployed Engineer, Deployment Strategist, Data Scientist, Data Analyst, and Data Engineer roles.
 
-Data Scientist · AI Engineer · United States
+- Portfolio: https://amulyapingili.github.io/portfolio/
+- LinkedIn: https://linkedin.com/in/amulyapingili/
+- Email: saiamulyapingili@gmail.com
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:saiamulyapingili@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/amulyapingili)
-![Profile Views](https://komarev.com/ghpvc/?username=AmulyaPingili&style=flat-square&color=6C63FF)
+## Current role
 
-</div>
+### Artizent, AI Solutions and Cloud Intern
 
----
+*Hybrid, Edison, New Jersey · September 2026 to Present*
 
-I’m a data scientist and AI engineer with an M.S. in Data Science, Analytics, and Engineering from Arizona State University. I build machine learning systems, LLM applications, data pipelines, and analytics tools that turn complex data into usable products.
+- Researched and designed an Accounts Payable automation POC on AWS using MCP connectors and Microsoft Dynamics 365.
+- Pitched AWS solutions to three customers and secured three clients.
+- Built Databricks Genie and Lakebase examples for natural-language analytics and hybrid retrieval over financial records.
+- Researched Unity Catalog, Unity Gateway, Lakeflow, Amazon Quick, and enterprise agent workflows.
 
-Most of my work has been around production AI systems, Text-to-SQL agents, RAG pipelines, ETL workflows, NLP automation, forecasting, and dashboards. I enjoy taking messy problems, shaping the data, building the model or pipeline, and turning the result into something people can actually use.
+## Previous experience
 
-I’m open to Data Science and AI Engineer roles.
+### ASU Enterprise Technology, AI Innovation Intern
 
----
+*Scottsdale, Arizona · June 2025 to May 2026*
 
-### Highlights
+- Built and evaluated a two-agent Text-to-SQL system across 39 benchmark queries. Improved the evaluation score from an early 36.8/100 snapshot to 71.67 through prompt refinement, knowledge-base restructuring, and workflow updates.
+- Built an Ethical AI evaluation pipeline using Python, Amazon SageMaker, and Amazon Redshift across 40+ model configurations.
+- Built a Slack API workflow for automated feature-request and bug classification.
+- Received the [ASU Sun Award](https://uto.asu.edu/sun-award) for self-initiated quality work.
 
-- 9 months of production AI engineering experience with ASU Enterprise Technology
-- Built Text-to-SQL agents, RAG pipelines, ETL systems, and NLP-powered automation
-- Full ML lifecycle experience across data engineering, modeling, evaluation, and deployment
-- Delivered dashboards and analysis across 2.1M+ rows
-- Strong working experience with Python, SQL, AWS, Azure, FastAPI, React, and Power BI
-- Business Analyst on a Mastercard Foundation RAG chatbot, supporting requirements, intern coordination, and progress tracking
-- Village Hacks winner, [Sun Award](https://uto.asu.edu/sun-award) recipient, and participant in 4 hackathons during Spring 2026
+## Selected projects
 
----
+### FDA-Grounded Clinical AI Platform
 
-### Work
+Built a clinical AI platform using hybrid retrieval-augmented generation grounded in FDA source material. Improved retrieval recall from 82% to 95% and evaluated retrieval quality.
 
-#### ASU Enterprise Technology, AI Acceleration Team  
-*AI Innovation Intern · Aug 2024 – May 2025*
+**Skills:** Hybrid RAG, vector retrieval, LLM evaluation, Python
 
-Worked on production AI systems for enterprise use cases at ASU. Built a Text-to-SQL agentic system evaluated across 39 questions, developed an Ethical AI data pipeline from JSON to SageMaker to Redshift, and created a Slack bot for automated feature and bug classification.
+### [Breathe California](https://breathe-california.vercel.app)
 
-I also researched and presented Topic Modeling with LLMs, including cost analysis, and served as Business Analyst on a Mastercard Foundation RAG chatbot. I received the [Sun Award](https://uto.asu.edu/sun-award) from ASU’s Director of Enterprise Planning for self-initiated quality work.
+Built an air-quality forecasting platform for 43 California counties using 30 XGBoost models and 2.1M records. The system uses an Azure medallion architecture and achieved hourly MAE of 2.34 versus a 4.06 baseline.
 
-#### [Breathe California](https://breathe-california.vercel.app)  
-*Masters Capstone · 2025–26*
+**Skills:** Python, XGBoost, FastAPI, React, Azure, GitHub Actions
 
-Built a real-time AQI forecasting platform for 43 California counties using 30 XGBoost models trained on 2.1M rows. The system achieved an hourly MAE of 2.34 µg/m³, performing 25% better than the baseline.
+### City Traffic Analytics
 
-The project includes a dashboard with an embedded Groq AI assistant, built with FastAPI, React, and Azure.
+Built a distributed natural-language analytics system over NYC crash data with FastAPI, Apache Airflow, Docker, MongoDB, and load testing.
 
-#### [ExoHabit](https://github.com/AmulyaPingili/Predicting_alien_worlds)  
-*Bachelors Capstone · 2023–24*
+**Skills:** Python, FastAPI, Airflow, Docker, MongoDB, distributed systems
 
-Built a LightGBM classifier on NASA exoplanet data to identify potentially habitable exoplanets. The project used physics-based feature engineering and Optuna hyperparameter tuning, achieving 95% accuracy and an F1 score of 0.9.
+### [ExoHabit](https://github.com/AmulyaPingili/Predicting_alien_worlds)
 
-I also created a Streamlit dashboard to explore habitable-zone candidates.
+Built a LightGBM classifier using NASA exoplanet data with Optuna hyperparameter tuning. Achieved 95% accuracy and 0.9 F1 score and published a Streamlit dashboard.
 
-#### [POP: Performance Optimisation Planner](https://github.com/bhawan-kumar/Pop)  
-*Winner, Village Hacks · UcheNova Track*
+**Skills:** Python, LightGBM, Optuna, Streamlit, NASA API
 
-Built a silent OS-level app-switch tracker to identify inefficient workflow patterns. The system does not use screenshots or microphone input. It uses Claude Computer Use to guide users through workflow fixes with cursor automation and ElevenLabs voice notifications.
+## Skills
 
-The project targets the estimated 55 minutes per day lost to redundant tool switching.
+**AI and ML:** LLM evaluation, hybrid RAG, vector retrieval, Text-to-SQL, XGBoost, LightGBM, scikit-learn, Hugging Face
 
----
+**Data and cloud:** Databricks, AWS, Azure, Apache Spark, PySpark, SageMaker, Redshift, Apache Airflow
 
-### Stack
+**Applications and integration:** FastAPI, MCP, React, Streamlit, Microsoft Dynamics 365, REST APIs
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Databases:** PostgreSQL, MongoDB, MySQL, ChromaDB, Supabase, pgvector
 
-**ML / AI**  
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-0077B5?style=flat-square)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21F?style=flat-square&logo=huggingface&logoColor=black)
-![LLMs](https://img.shields.io/badge/LLMs-6C63FF?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat-square)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-20C997?style=flat-square)
+**Analytics:** SQL, Tableau, Excel, Power BI, Pandas
 
-**Data & Cloud**  
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![AWS SageMaker](https://img.shields.io/badge/SageMaker-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+**Languages:** Python, SQL, R, TypeScript, JavaScript
 
-**Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+## Certification
 
-**Frameworks**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=flat-square)
-
----
-
-<div align="center">
-  <i>Open to Data Science and AI Engineer roles · M.S. Data Science, Analytics & Engineering · Arizona State University</i>
-</div>
+- Claude Certified Architect – Foundations (CCAR-F), Anthropic. Expires September 2027.
