@@ -1,6 +1,6 @@
 # Sai Amulya Pingili
 
-AI engineer with 1 year 7 months of experience across LLM systems, cloud architecture, data engineering, and analytics. Currently an AI Solutions and Cloud Intern at Artizent and an M.S. Data Science, Analytics & Engineering graduate from Arizona State University, May 2026.
+AI engineer with experience across LLM systems, cloud architecture, data engineering, and analytics. Currently an AI Solutions and Cloud Intern at Artizent and an M.S. Data Science, Analytics & Engineering graduate from Arizona State University, May 2026.
 
 Based in Old Bridge, New Jersey. Open to AI Engineer, Forward Deployed Engineer, Deployment Strategist, Data Scientist, Data Analyst, and Data Engineer roles.
 
